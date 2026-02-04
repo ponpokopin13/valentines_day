@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <h1>You guessed {{ score }}/{{ total }} 💘</h1>
+    <p>
+        Which means you’ve earned the truth…
+    </p>
+    <a href="{{ url_for('final') }}" class="btn">Reveal 💌</a>
+</div>
+{% endblock %}

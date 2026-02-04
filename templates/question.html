@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <h2>{{ qno }} / {{ total }}</h2>
+    <p class="question">{{ q.question }}</p>
+
+    <form method="POST">
+        {% for opt in q.options %}
+        <button class="btn" name="option" value="{{ opt }}">{{ opt }}</button>
+        {% endfor %}
+    </form>
+</div>
+{% endblock %}
